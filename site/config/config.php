@@ -13,7 +13,7 @@ return [
         'spam' => [
             'delete' => false,
             'verification' => [
-                'enabled' => true,
+                'enabled' => false,
                 'filterUnverified' => true,
                 'ttl' => 1,
                 'secret' => 'my-extremly-secure-secret',
